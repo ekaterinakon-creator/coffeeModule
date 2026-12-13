@@ -1,0 +1,7 @@
+D:\simss\projectssss\homework_coffee\bin\Debug\homework_coffee.exe.config
+D:\simss\projectssss\homework_coffee\bin\Debug\homework_coffee.exe
+D:\simss\projectssss\homework_coffee\bin\Debug\homework_coffee.pdb
+D:\simss\projectssss\homework_coffee\obj\Debug\homework_coffee.csproj.AssemblyReference.cache
+D:\simss\projectssss\homework_coffee\obj\Debug\homework_coffee.csproj.CoreCompileInputs.cache
+D:\simss\projectssss\homework_coffee\obj\Debug\homework_coffee.exe
+D:\simss\projectssss\homework_coffee\obj\Debug\homework_coffee.pdb
